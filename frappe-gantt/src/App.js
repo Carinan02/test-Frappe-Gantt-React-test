@@ -130,7 +130,7 @@ export default function App() {
 
   return (
     <Root>
-      <h1>Frappe Gantt</h1>
+      <h1>This is the working Branch Frappe Gantt</h1>
 
       <ConfigContainer>
         <Option>
